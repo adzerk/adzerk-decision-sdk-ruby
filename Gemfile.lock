@@ -1,7 +1,7 @@
 PATH
   remote: .
   specs:
-    adzerk_decision_sdk (1.0.0.pre.beta.13)
+    adzerk_decision_sdk (1.0.0.pre.beta.18)
       typhoeus (~> 1.4)
 
 GEM
@@ -16,7 +16,7 @@ GEM
       ffi (>= 1.15.0)
     ffi (1.17.3)
     io-console (0.8.2)
-    json (2.18.1)
+    json (2.19.9)
     language_server-protocol (3.17.0.5)
     lint_roller (1.1.0)
     method_source (1.1.0)
@@ -83,4 +83,4 @@ DEPENDENCIES
   rubocop (~> 1.50)
 
 BUNDLED WITH
-   2.1.2
+   2.6.9
