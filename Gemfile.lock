@@ -83,4 +83,4 @@ DEPENDENCIES
   rubocop (~> 1.50)
 
 BUNDLED WITH
-   2.1.2
+   2.6.9
